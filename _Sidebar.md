@@ -1,6 +1,14 @@
 **[Deepity Wiki](Home)**
 
-**On this page**
+**Pages**
+- [Home](Home)
+- [Network Variants](Network-Variants)
+- [CUDA Backend](CUDA-Backend)
+- [Examples](Examples)
+
+---
+
+**On the Home page**
 - [Overview](Home#-overview)
 - [Core Architectural Features](Home#core-architectural-features)
 - [API Reference](Home#-api-reference)

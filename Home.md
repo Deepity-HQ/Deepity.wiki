@@ -45,7 +45,7 @@ Batching provides massive scaling. Through hardware profiling, a batch size of *
 
 ### Python Interface
 
-Deepity ships with lightweight Python bindings via [nanobind](https://github.com/wjakob/nanobind). The Python package (`pydeepity`) accepts standard NumPy arrays but executes the entire inference loop in native C++ memory, running significantly faster than naive vectorization.
+Deepity ships with lightweight Python bindings via [nanobind](https://github.com/wjakob/nanobind). Install with `pip install pydeepity`, then `import deepity` (the distribution name on PyPI and the importable module name differ). It accepts standard NumPy arrays but executes the entire inference loop in native C++ memory, running significantly faster than naive vectorization.
 
 ```bash
 pip install pydeepity
